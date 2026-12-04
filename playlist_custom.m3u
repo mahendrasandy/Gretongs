@@ -1,20 +1,22 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="LIVE" tvg-logo="https://i.imgur.com/u2oTDyd.jpeg" group-title="🔴WHATSAPP",085333640016
 https://ptv2026.com/get_max.mpd?username=vip_3klp0es8&amp;password=wg3piwEs&amp;editId=8e59605c-9093-4b0f-a379-161a08d53705&amp;sub=t2
-#EXTINF:-1 tvg-id="LIVE" tvg-logo="https://i.imgur.com/gktNVB9.jpeg" group-title="🔴LIVE", 19:00_ SEMEN PADANG vs PSPS RIAU
-https://live3979.zundrixmediapipeline.com/live/channel17.m3u8
-#EXTINF:-1 tvg-id="LIVE" tvg-logo="https://i.imgur.com/gktNVB9.jpeg" group-title="🔴LIVE", 19:15_ PHNOM PENH vs GANGWON 
-https://live3979.zundrixmediapipeline.com/live/channel1.m3u8
-#EXTINF:-1 tvg-id="LIVE" tvg-logo="https://i.imgur.com/gktNVB9.jpeg" group-title="🔴LIVE", 19:15_ KITCHEE vs KUCHING CITY
-https://live3979.zundrixmediapipeline.com/live/channel6.m3u8
-#EXTINF:-1 tvg-id="LIVE" tvg-logo="https://i.imgur.com/gktNVB9.jpeg" group-title="🔴LIVE", 20:00_ ITALY U17 vs BELGIUM U17
-https://live3979.zundrixmediapipeline.com/live/channel6.m3u8
-#EXTINF:-1 tvg-id="LIVE" tvg-logo="https://i.imgur.com/gktNVB9.jpeg" group-title="🔴LIVE", 21:00_ CROATIA U17 vs ARGENTINA U17
-https://live3979.zundrixmediapipeline.com/live/channel2.m3u8
-#EXTINF:-1 tvg-id="LIVE" tvg-logo="https://i.imgur.com/gktNVB9.jpeg" group-title="🔴LIVE", 22:00_ BRASIL U17 vs MAROCCO U17
+#EXTINF:-1 tvg-id="LIVE" tvg-logo="https://i.imgur.com/gktNVB9.jpeg" group-title="🔴LIVE", 19:00_ DEWA UNITED vs MADURA UNITED
 https://live3979.zundrixmediapipeline.com/live/channel11.m3u8
+#EXTINF:-1 tvg-id="LIVE" tvg-logo="https://i.imgur.com/gktNVB9.jpeg" group-title="🔴LIVE", 19:00_ BHAYANGKARA FC vs PERSIJA JAKARTA
+https://live3979.zundrixmediapipeline.com/live/channel12.m3u8
+#EXTINF:-1 tvg-id="LIVE" tvg-logo="https://i.imgur.com/gktNVB9.jpeg" group-title="🔴LIVE", 20:00_ KELANTAN vs NEGERI SEMBILAN
+https://live3979.zundrixmediapipeline.com/live/channel23.m3u8
+#EXTINF:-1 tvg-id="LIVE" tvg-logo="https://i.imgur.com/gktNVB9.jpeg" group-title="🔴LIVE", 20:00_ MALI U17vs VENEZUELA U17
+https://live3979.zundrixmediapipeline.com/live/channel22.m3u8
+#EXTINF:-1 tvg-id="LIVE" tvg-logo="https://i.imgur.com/gktNVB9.jpeg" group-title="🔴LIVE", 21:00_ GREECE U17 vs SENEGAL U17
+https://live3979.zundrixmediapipeline.com/live/channel18.m3u8
+#EXTINF:-1 tvg-id="LIVE" tvg-logo="https://i.imgur.com/gktNVB9.jpeg" group-title="🔴LIVE", 22:00_ SERBIA U17 vs FRANCE U17
+https://live3979.zundrixmediapipeline.com/live/channel5.m3u8
+#EXTINF:-1 tvg-id="LIVE" tvg-logo="https://i.imgur.com/gktNVB9.jpeg" group-title="🔴LIVE", 23:00_ JAPAN U17 vs COLOMBIA 17
+https://live3979.zundrixmediapipeline.com/live/channel1.m3u8
 #EXTINF:-1 tvg-id="LIVE" tvg-logo="https://i.imgur.com/gktNVB9.jpeg" group-title="🔴LIVE", 23:00_ SPAIN U17 vs IRELAND U17
-https://live3979.zundrixmediapipeline.com/live/channel15.m3u8
+======PLAYLIST IPTV PRO BY ZACK====
 #EXTINF:-1 group-title="🔴NASIONAL" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQN5reR_YAbbtGqawoaCyr1EMcDnthW8l2D3w&amp;s", MNCTV 
 https://r-plus.sedotcw3.workers.dev/index.m3u8?id=mnctv
 #EXTINF:-1 group-title="🔴NASIONAL" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQtUOUlxejAsHRp5clHl6TFuxKb64H1oe6VKw&amp;s", RCTI 
@@ -334,23 +336,23 @@ http://line.conex-tivi.cc/live/R6GJ59/W1FHJP/823904.ts
 #EXTINF:-1 group-title="🔴DISNEY+ VIP" tvg-logo="https://i.imgur.com/ocRElfG.png", DISNEY+ 11
 http://line.conex-tivi.cc/live/R6GJ59/W1FHJP/823907.ts
 #EXTINF:-1 group-title="🔴AF SPORT" tvg-logo="https://i.imgur.com/CWpV1Il.png",BEIN 1 sd
-http://ott.kootv.us/play/live.php?mac=00:1a:79:b5:a7:3b&amp;stream=1156613&amp;extension=ts&amp;play_token=FspvXMOJc6
+http://mag.dino.ws/play/live.php?mac=00:1A:79:78:85:6B&stream=1156613&extension=ts&play_token=7GjVd6Y1tE
 #EXTINF:-1 group-title="🔴AF SPORT" tvg-logo="https://i.imgur.com/CWpV1Il.png",BEIN 2 sd
-http://ott.kootv.us/play/live.php?mac=00:1a:79:b5:a7:3b&amp;stream=1156612&amp;extension=ts&amp;play_token=GlnB7h5Svh
+http://mag.dino.ws/play/live.php?mac=00:1A:79:78:85:6B&stream=1156612&extension=ts&play_token=PE0vJOLSWw
 #EXTINF:-1 group-title="🔴AF SPORT" tvg-logo="https://i.imgur.com/CWpV1Il.png",BEIN 3 sd
-http://ott.kootv.us/play/live.php?mac=00:1a:79:b5:a7:3b&amp;stream=1156611&amp;extension=ts&amp;play_token=jaV6xL2jEP
+http://mag.dino.ws/play/live.php?mac=00:1A:79:78:85:6B&stream=1156611&extension=ts&play_token=2rLIYpKEFn
 #EXTINF:-1 group-title="🔴AF SPORT" tvg-logo="https://i.imgur.com/CWpV1Il.png",BEIN 4 sd
-http://ott.kootv.us/play/live.php?mac=00:1a:79:b5:a7:3b&amp;stream=1156610&amp;extension=ts&amp;play_token=c81yyjah5W
+http://mag.dino.ws/play/live.php?mac=00:1A:79:78:85:6B&stream=1156610&extension=ts&play_token=nyyADJ7PZn
 #EXTINF:-1 group-title="🔴AF SPORT" tvg-logo="https://i.imgur.com/CWpV1Il.png",BEIN 5 sd
-http://ott.kootv.us/play/live.php?mac=00:1a:79:b5:a7:3b&amp;stream=1156609&amp;extension=ts&amp;play_token=85LXw3KOZz
+http://mag.dino.ws/play/live.php?mac=00:1A:79:78:85:6B&stream=1156609&extension=ts&play_token=j9Z6jeyWti
 #EXTINF:-1 group-title="🔴AF SPORT" tvg-logo="https://i.imgur.com/CWpV1Il.png",BEIN 6 sd
-http://ott.kootv.us/play/live.php?mac=00:1a:79:b5:a7:3b&amp;stream=1156608&amp;extension=ts&amp;play_token=IWotvxfdrZ
+http://mag.dino.ws/play/live.php?mac=00:1A:79:78:85:6B&stream=1156608&extension=ts&play_token=MA9ooTM9ov
 #EXTINF:-1 group-title="🔴AF SPORT" tvg-logo="https://i.imgur.com/CWpV1Il.png",BEIN 7 sd
-http://ott.kootv.us/play/live.php?mac=00:1a:79:b5:a7:3b&amp;stream=1156607&amp;extension=ts&amp;play_token=m24AkJGIUi
+http://mag.dino.ws/play/live.php?mac=00:1A:79:78:85:6B&stream=1156607&extension=ts&play_token=W52M1X37JL
 #EXTINF:-1 group-title="🔴AF SPORT" tvg-logo="https://i.imgur.com/CWpV1Il.png",BEIN 8 sd
-http://ott.kootv.us/play/live.php?mac=00:1a:79:b5:a7:3b&amp;stream=1156606&amp;extension=ts&amp;play_token=IisXkg5jcE
+http://mag.dino.ws/play/live.php?mac=00:1A:79:78:85:6B&stream=1156606&extension=ts&play_token=N8cNe0FdJs
 #EXTINF:-1 group-title="🔴AF SPORT" tvg-logo="https://i.imgur.com/CWpV1Il.png",BEIN 9 sd
-http://ott.kootv.us/play/live.php?mac=00:1a:79:b5:a7:3b&amp;stream=1156605&amp;extension=ts&amp;play_token=FSmLMYGm5t
+http://mag.dino.ws/play/live.php?mac=00:1A:79:78:85:6B&stream=1156605&extension=ts&play_token=PLC0GdiHNZ
 #EXTINF:-1 tvg-logo="https://i.imgur.com/CkoAvYH.png" group-title="🔴AF SPORT",ESPN SD
 http://asxc.pro:80/live/887429/DNFgcu/71913.ts
 #EXTINF:-1 tvg-logo="https://i.imgur.com/ZAHnoPh.png" group-title="🔴AF SPORT",ESPN 2 HD
