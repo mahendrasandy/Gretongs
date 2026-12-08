@@ -1,18 +1,14 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="LIVE" tvg-logo="https://i.imgur.com/u2oTDyd.jpeg" group-title="🔴WHATSAPP",085333640016
 https://ptv2026.com/get_max.mpd?username=vip_3klp0es8&amp;password=wg3piwEs&amp;editId=8e59605c-9093-4b0f-a379-161a08d53705&amp;sub=t2
-#EXTINF:-1 tvg-id="LIVE" tvg-logo="https://i.imgur.com/gktNVB9.jpeg" group-title="🔴LIVE",15:30_ PERSIJAP JEPARA vs AREMA FC
-https://live2.streamhaulcdn.com/livecdn/channel-16.m3u8?auth_key=3000001796435611-0-0-3efec48797866a6f14f057af78d022cd
-#EXTINF:-1 tvg-id="LIVE" tvg-logo="https://i.imgur.com/gktNVB9.jpeg" group-title="🔴LIVE", 15:45_ PENANG FC vs STAR CITY
-https://live3979.zundrixmediapipeline.com/live/channel28.m3u8
-#EXTINF:-1 tvg-id="LIVE" tvg-logo="https://i.imgur.com/gktNVB9.jpeg" group-title="🔴LIVE", 16:00_ SABAH FV vs MELAKA FC
-https://live3979.zundrixmediapipeline.com/live/channel7.m3u8
-#EXTINF:-1 tvg-id="LIVE" tvg-logo="https://i.imgur.com/gktNVB9.jpeg" group-title="🔴LIVE", 19:00_ JAVA UNITED vs PSIM YOGYAKARTA
-https://live3979.zundrixmediapipeline.com/live/channel14.m3u8
-#EXTINF:-1 tvg-id="LIVE" tvg-logo="https://i.imgur.com/gktNVB9.jpeg" group-title="🔴LIVE", 19:00_ GARUDAYAKSA vs BORNEO FC
-https://live3979.zundrixmediapipeline.com/live/channel21.m3u8
-#EXTINF:-1 tvg-id="LIVE" tvg-logo="https://i.imgur.com/gktNVB9.jpeg" group-title="🔴LIVE", 20:00_ SELANGOR vs DPMM FC
-https://live3979.zundrixmediapipeline.com/live/channel28.m3u8
+#EXTINF:-1 tvg-id="LIVE" tvg-logo="https://i.imgur.com/gktNVB9.jpeg" group-title="🔴LIVE",15:30_ PSM MAKASSAR vs PERSIK KEDIRI
+https://live3979.zundrixmediapipeline.com/live/channel1.m3u8
+#EXTINF:-1 tvg-id="LIVE" tvg-logo="https://i.imgur.com/gktNVB9.jpeg" group-title="🔴LIVE", 15:30_ PERSIBA vs PERSIS SOLO
+https://tg1n0gr4ugmtwgczdcqjqgr5n45djq31unmutqiwsg45ucpzzr3mnp7ozr3d4.100ycdn.com/live1.quickscoreboardz.com/live/channel7/playlist.m3u8?wsSecret=b803defc34351eb2288d12e9b038f4e2&wsABSTime=1796760597&wsSession=f393684ae529da57f18676ba-179671739961659&wsIPSercert=f02ab771a11314ccf70994aed4bacb11&wsBindIP=2&wsserid=1168287746149776142
+#EXTINF:-1 tvg-id="LIVE" tvg-logo="https://i.imgur.com/gktNVB9.jpeg" group-title="🔴LIVE", 19:00_ MADURA UTD vs BALI UTD
+https://live3979.zundrixmediapipeline.com/live/channel5.m3u8
+#EXTINF:-1 tvg-id="LIVE" tvg-logo="https://i.imgur.com/gktNVB9.jpeg" group-title="🔴LIVE", 19:00_ ADHYAKSA vs PERSIJA JAKARTA
+https://live3979.zundrixmediapipeline.com/live/channel19.m3u8
 #EXTINF:-1 tvg-id="LIVE" tvg-logo="https://i.imgur.com/gktNVB9.jpeg" group-title="🔴LIVE", 23:00_ SPAIN U17 vs IRELAND U17
 ======PLAYLIST IPTV PRO BY ZACK====
 #EXTINF:-1 group-title="🔴NASIONAL" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQN5reR_YAbbtGqawoaCyr1EMcDnthW8l2D3w&amp;s", MNCTV 
