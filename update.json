@@ -1,6 +1,6 @@
 {
-  "versionCode": 4,
-  "versionName": "4.0",
-  "apkUrl": "https://github.com/mahendrasandy/Gretongs/releases/download/v4/EndroooTV_v4.apk",
-  "releaseNotes": "- Optimasi scroll dan pindah channel lebih ringan\n- Perbaikan layar standby saat menonton\n- Peningkatan performa pemutar video"
+  "versionCode": 5,
+  "versionName": "5.0",
+  "apkUrl": "https://github.com/mahendrasandy/Gretongs/releases/download/v5/EndroooTV_v5.apk",
+  "releaseNotes": "- Auto-Resume langsung Fullscreen ke channel terakhir\n- Mini Channel Drawer di Fullscreen (tekan Kiri)\n- Kategori ★ Favorit (tahan OK 1 detik pada channel)\n- Badge info resolusi/FPS & ganti Aspek Rasio cepat (tekan Kanan)\n- Kunci menu Pengaturan dengan PIN 4 digit"
 }
