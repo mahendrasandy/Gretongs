@@ -1,6 +1,6 @@
 {
-  "versionCode": 3,
-  "versionName": "2.1",
-  "apkUrl": "https://raw.githubusercontent.com/mahendrasandy46/Endroootv-playlist/main/EndroooTV_v2.1.apk",
-  "releaseNotes": "Perbaikan info janda janda gacor"
+  "versionCode": 4,
+  "versionName": "2.2",
+  "apkUrl": "https://github.com/mahendrasandy/Gretongs/releases/download/v4/EndroooTV_v4.apk",
+  "releaseNotes": "- Optimasi scroll dan pindah channel lebih ringan\n- Perbaikan layar standby saat menonton\n- Peningkatan performa pemutar video"
 }
